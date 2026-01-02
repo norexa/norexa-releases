@@ -1,0 +1,521 @@
+{
+  "version": "1.0.0",
+  "releaseDate": "2026-01-02",
+  "changelog": "- Initial release",
+  "mandatory": false,
+  "minVersion": "1.0.0",
+  "components": {
+    "app": {
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "chrome_100_percent.pak",
+          "hash": "sha256:49aff5690cb9b0f54f831351aa0f64416ba180a0c4891a859fa7294e81e9c8e3",
+          "size": 154426,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/chrome_100_percent.pak"
+        },
+        {
+          "path": "chrome_200_percent.pak",
+          "hash": "sha256:4d5b51f720f7d3146e131c54a6f75e4e826c61b2ff15c8955f6d6dd15bedf106",
+          "size": 235060,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/chrome_200_percent.pak"
+        },
+        {
+          "path": "d3dcompiler_47.dll",
+          "hash": "sha256:7353f25dc5cf84d09894e3e0461cef0e56799adbc617fce37620ca67240b547d",
+          "size": 4916712,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/d3dcompiler_47.dll"
+        },
+        {
+          "path": "ffmpeg.dll",
+          "hash": "sha256:11daf2bf89a3ac660533b3e487e0624668b35f45d2bd94e9b0324bce8758de60",
+          "size": 2866176,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/ffmpeg.dll"
+        },
+        {
+          "path": "icudtl.dat",
+          "hash": "sha256:7bf96c193befbf23514401f8f6568076450ade52dd1595b85e4dfcf3de5f6fb9",
+          "size": 10717680,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/icudtl.dat"
+        },
+        {
+          "path": "libEGL.dll",
+          "hash": "sha256:a4336a318e8d92a47843d5fe429dc6d1ff7271d8bac189d719bc8074a128fd6e",
+          "size": 479232,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/libEGL.dll"
+        },
+        {
+          "path": "libGLESv2.dll",
+          "hash": "sha256:7b0baa9e2e731716efe3e0bebf6a0bcd2d64f35d9f62b20d23acb4e098c9be36",
+          "size": 7692800,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/libGLESv2.dll"
+        },
+        {
+          "path": "LICENSE.electron.txt",
+          "hash": "sha256:5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
+          "size": 1096,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/LICENSE.electron.txt"
+        },
+        {
+          "path": "LICENSES.chromium.html",
+          "hash": "sha256:ad35e72893910d6f6ed20f4916457417af05b94ab5204c435c35f66a058d156b",
+          "size": 9174266,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/LICENSES.chromium.html"
+        },
+        {
+          "path": "locales/af.pak",
+          "hash": "sha256:e36a906908a92dad39ad8e5b344b38c538574e35c5386ac2b901640b202d3228",
+          "size": 489715,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/af.pak"
+        },
+        {
+          "path": "locales/am.pak",
+          "hash": "sha256:1847f8517d8f26c856adbf08df3996d5f3b7ab61378199c138346bfe29675f01",
+          "size": 794986,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/am.pak"
+        },
+        {
+          "path": "locales/ar.pak",
+          "hash": "sha256:04e83274dec0274dccbd97dabcefe3174ea1da5b62b5d24e047e2036b93f3482",
+          "size": 871955,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/ar.pak"
+        },
+        {
+          "path": "locales/bg.pak",
+          "hash": "sha256:24c09721c3cb4f3fe7eb403113375257197bed808295c6b85532409b6664db45",
+          "size": 906398,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/bg.pak"
+        },
+        {
+          "path": "locales/bn.pak",
+          "hash": "sha256:bf2fa4c57095e0be63e8cd1ae6d2389d6417a91d8c9e1970eeee5363c46f0d27",
+          "size": 1170199,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/bn.pak"
+        },
+        {
+          "path": "locales/ca.pak",
+          "hash": "sha256:f4da114b473c34e0946b12289f6e802fcede2f66013d4f184c729a1f8ae7350e",
+          "size": 551632,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/ca.pak"
+        },
+        {
+          "path": "locales/cs.pak",
+          "hash": "sha256:5635587f6ffb152c027b4357092fe78168e31cbc7f6be694c627f819c1ad1d73",
+          "size": 568567,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/cs.pak"
+        },
+        {
+          "path": "locales/da.pak",
+          "hash": "sha256:0c75acb008dd5c918d8a1a73c22fa7c503961481bf1708f6bda0da58693c3c08",
+          "size": 513715,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/da.pak"
+        },
+        {
+          "path": "locales/de.pak",
+          "hash": "sha256:e33ea8240835cc775a9e88942aa2905d17cef84929602fd2c4f26f33f9bdc52a",
+          "size": 549246,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/de.pak"
+        },
+        {
+          "path": "locales/el.pak",
+          "hash": "sha256:f1e01eeb90c0842f7af927f65d034fc93fdbcbcb9b9ea7e31c79761c316c8fb8",
+          "size": 994931,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/el.pak"
+        },
+        {
+          "path": "locales/en-GB.pak",
+          "hash": "sha256:ad460425c88be889d6d6a9b69d0b6f64e2e957bf8ac4f230de4d25340c75ba87",
+          "size": 447042,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/en-GB.pak"
+        },
+        {
+          "path": "locales/en-US.pak",
+          "hash": "sha256:20be1732675fedf380010b09936ed65c71bb761d0a05732215ef0795b5aba606",
+          "size": 451080,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/en-US.pak"
+        },
+        {
+          "path": "locales/es-419.pak",
+          "hash": "sha256:06d13ffc791bb7189f5afbb166b1dc2bcf9309f04b68e4f16baacd4b3f625021",
+          "size": 543303,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/es-419.pak"
+        },
+        {
+          "path": "locales/es.pak",
+          "hash": "sha256:77aa01763c114b75a83de3c34c60497b1ca23c98523f58a43c76aae7380ab3b6",
+          "size": 543232,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/es.pak"
+        },
+        {
+          "path": "locales/et.pak",
+          "hash": "sha256:ac1431e61f8c6c56ef96860dc8a8ddf840dbf6965af6b920d811b7e39adab6b1",
+          "size": 493540,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/et.pak"
+        },
+        {
+          "path": "locales/fa.pak",
+          "hash": "sha256:d77aadacdb5b72345c68590ece6463efcdd4e8817fe3dedad98d64f132b8e48f",
+          "size": 808052,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/fa.pak"
+        },
+        {
+          "path": "locales/fi.pak",
+          "hash": "sha256:ae902ab57a1325d4f0a0a1c69790f28f5e49b5671a99c4c315367b4425d1de97",
+          "size": 504052,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/fi.pak"
+        },
+        {
+          "path": "locales/fil.pak",
+          "hash": "sha256:a30015021fb928bcf16f9409fb45fb89ca3d196bafb3597df3fe4a9e477a3fd9",
+          "size": 569703,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/fil.pak"
+        },
+        {
+          "path": "locales/fr.pak",
+          "hash": "sha256:c22e274fbc4a033cb8a9a4e9a96f82487dc671ec0ad49b3257939d2a8a751442",
+          "size": 587932,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/fr.pak"
+        },
+        {
+          "path": "locales/gu.pak",
+          "hash": "sha256:7b06f3b7040901e7dbd2884ba534d43e73013ce0677bc725d53bccd54759ad5e",
+          "size": 1148544,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/gu.pak"
+        },
+        {
+          "path": "locales/he.pak",
+          "hash": "sha256:d71c98ed9ef2aaf13033332dcd40f41785656c156d41614916353daa3ea5f2a7",
+          "size": 708276,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/he.pak"
+        },
+        {
+          "path": "locales/hi.pak",
+          "hash": "sha256:352f833b4f936369216eeaa1f8c5e652b34a36cc143ff9a872b0608e4e88957c",
+          "size": 1211426,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/hi.pak"
+        },
+        {
+          "path": "locales/hr.pak",
+          "hash": "sha256:f882072827c75a5c046e29cc4e2468a41cb786199045b58550e978272d338fe8",
+          "size": 548310,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/hr.pak"
+        },
+        {
+          "path": "locales/hu.pak",
+          "hash": "sha256:e806294a2d609a514dfa416a07625fb2f173018bb2e278323f752efc459c39f8",
+          "size": 590492,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/hu.pak"
+        },
+        {
+          "path": "locales/id.pak",
+          "hash": "sha256:c8e30f0c11d78c7d603df40bf6e9b2fe896eb36a8eee27d9621a537545b2f609",
+          "size": 486837,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/id.pak"
+        },
+        {
+          "path": "locales/it.pak",
+          "hash": "sha256:89d7ec12aa52d5f2298d3fddfa24439bd89031c4341f1d2b9900a2e46664f7d8",
+          "size": 536254,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/it.pak"
+        },
+        {
+          "path": "locales/ja.pak",
+          "hash": "sha256:4c34aafd5794886a4d091c4f4a97642bb9f199b90203d904e14e503fc3edb845",
+          "size": 655212,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/ja.pak"
+        },
+        {
+          "path": "locales/kn.pak",
+          "hash": "sha256:eb1bd5b8f89b9e9b568912455ad3b8a791f3370a34411e6fc982a661cc1b05ad",
+          "size": 1316964,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/kn.pak"
+        },
+        {
+          "path": "locales/ko.pak",
+          "hash": "sha256:87f8003e7fe90a487c1007a626d30b8a77feb54e627d3fe365ddb6a66a7e4ac4",
+          "size": 553673,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/ko.pak"
+        },
+        {
+          "path": "locales/lt.pak",
+          "hash": "sha256:95253deae9554317c60490a982a4d310c87238096e3bad0329e8bf4c944cbaed",
+          "size": 594260,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/lt.pak"
+        },
+        {
+          "path": "locales/lv.pak",
+          "hash": "sha256:54541c9adee8711c3d391b67b2081214166621212a670b0f2d633d1e2623a757",
+          "size": 593573,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/lv.pak"
+        },
+        {
+          "path": "locales/ml.pak",
+          "hash": "sha256:957b57bac9d8a927be5cfbb74d23dcf69cf2678ecd4fcf2158a391f7a02fea87",
+          "size": 1369647,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/ml.pak"
+        },
+        {
+          "path": "locales/mr.pak",
+          "hash": "sha256:bf42c87554153b83e53ed8b839a74a50e893abda190d7ddd73521cc6d121dfa7",
+          "size": 1125467,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/mr.pak"
+        },
+        {
+          "path": "locales/ms.pak",
+          "hash": "sha256:280ae72f9fb328d6b9e0baa5c27157e7e5bf0ebf699ebeac597da0ed4f670776",
+          "size": 510468,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/ms.pak"
+        },
+        {
+          "path": "locales/nb.pak",
+          "hash": "sha256:1a35a4e5348ca851adec4ea1c666d56750d39174a35d74ab87cd061abe063bf3",
+          "size": 495339,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/nb.pak"
+        },
+        {
+          "path": "locales/nl.pak",
+          "hash": "sha256:9b46eec8a0b0b568ddc35387ca02c2116baa7520efb04d92325fec17d5091353",
+          "size": 511257,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/nl.pak"
+        },
+        {
+          "path": "locales/pl.pak",
+          "hash": "sha256:c8f76ef189d14a0c75407dc40348cd9171f5997a94a4961d86152cea2258ecf6",
+          "size": 571219,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/pl.pak"
+        },
+        {
+          "path": "locales/pt-BR.pak",
+          "hash": "sha256:3ef0114eaf2268262cd594bfe33b56b24fb416d23d6fd125a9ae022d8eceaa99",
+          "size": 537107,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/pt-BR.pak"
+        },
+        {
+          "path": "locales/pt-PT.pak",
+          "hash": "sha256:b9439000c1c75565c2f223612079a51971ac54a3786d5b631f20436447929465",
+          "size": 539844,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/pt-PT.pak"
+        },
+        {
+          "path": "locales/ro.pak",
+          "hash": "sha256:5e5d1cde0fceb570c20e7485b32f0ef7ad59569b93574fcbbc7aead4906e7d14",
+          "size": 559523,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/ro.pak"
+        },
+        {
+          "path": "locales/ru.pak",
+          "hash": "sha256:07dbeee5a0b9c6c978d1c593db5dd6152003fa12170a8189bdde77908d826dcf",
+          "size": 919180,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/ru.pak"
+        },
+        {
+          "path": "locales/sk.pak",
+          "hash": "sha256:be66b2442b5b4a6dc28a14545e2c4a0bc7f9e6547a89f974d7b8a63525c1855f",
+          "size": 577498,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/sk.pak"
+        },
+        {
+          "path": "locales/sl.pak",
+          "hash": "sha256:8095ce45373d8de8dd243fec034643060cbff67a48fa81414e31a0b9327eefc4",
+          "size": 554338,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/sl.pak"
+        },
+        {
+          "path": "locales/sr.pak",
+          "hash": "sha256:a50c82c0db17e2aa4a62068ca2b210fd9847d32bf2134d6d5af1fc4b7050091a",
+          "size": 853696,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/sr.pak"
+        },
+        {
+          "path": "locales/sv.pak",
+          "hash": "sha256:a615c0756155436781f8e8543d4b4163b7d96cbdf58ba86ddce8b39c5b7a17c8",
+          "size": 498248,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/sv.pak"
+        },
+        {
+          "path": "locales/sw.pak",
+          "hash": "sha256:ecc84d9a40448772697c14f27b1297fcdce12df30d008a7d4149a6aa587d85a8",
+          "size": 524797,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/sw.pak"
+        },
+        {
+          "path": "locales/ta.pak",
+          "hash": "sha256:3c8dce29bcf2b60bcc273229afca64eb07a73c729d0d20e35455cc5d933e9a69",
+          "size": 1358123,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/ta.pak"
+        },
+        {
+          "path": "locales/te.pak",
+          "hash": "sha256:7f28d607ed94e339b677cd5556202fb60f7e801e74af16397ef610c7302f6957",
+          "size": 1255925,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/te.pak"
+        },
+        {
+          "path": "locales/th.pak",
+          "hash": "sha256:f5118ca292c570e69972ff8a7a81940a98dbf4519532ceff133488a329825f78",
+          "size": 1055231,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/th.pak"
+        },
+        {
+          "path": "locales/tr.pak",
+          "hash": "sha256:0fd794b314d12652ca5c1986795a00bd0116b44a3163d2ea0b26560e3ad23eee",
+          "size": 535874,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/tr.pak"
+        },
+        {
+          "path": "locales/uk.pak",
+          "hash": "sha256:ef7ffd8792b482829f31924241e6bd12dccdfdf404a0781bb28747c308649c0a",
+          "size": 918373,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/uk.pak"
+        },
+        {
+          "path": "locales/ur.pak",
+          "hash": "sha256:2e0b43afa9c69288586ed404564ee2f420a87ff7936bdb48efbf21ce8f58f468",
+          "size": 801665,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/ur.pak"
+        },
+        {
+          "path": "locales/vi.pak",
+          "hash": "sha256:030d29bfc26f9f08db13455c0d635f33b0315905d27d030d9f7813dadd899603",
+          "size": 634523,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/vi.pak"
+        },
+        {
+          "path": "locales/zh-CN.pak",
+          "hash": "sha256:374aed2859320a7287b64a8d1b150f7de05a931be3603a541b68ddd64ea361b1",
+          "size": 458528,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/zh-CN.pak"
+        },
+        {
+          "path": "locales/zh-TW.pak",
+          "hash": "sha256:d2c4aec734bc94fbe7d60666343b4e419be5e2cd1ff445a8bbf14fb4b8d3d715",
+          "size": 453011,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/locales/zh-TW.pak"
+        },
+        {
+          "path": "NowacS.exe",
+          "hash": "sha256:839c08fafeffc6fba690698638c577110745a6f81ed49ce0f12713db8ee5cb29",
+          "size": 176265216,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/NowacS.exe"
+        },
+        {
+          "path": "resources/app-update.yml",
+          "hash": "sha256:bd653c4c712511c4400f2c8a331126b8c07e45cd8601832244e412c09557accf",
+          "size": 99,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/app-update.yml"
+        },
+        {
+          "path": "resources/app.asar",
+          "hash": "sha256:3a319cb5b88cfdf0c59cbd0147896cf6af81da6694582ca8c8c3b0673ea4e6c1",
+          "size": 12237261,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/app.asar"
+        },
+        {
+          "path": "resources/app.asar.unpacked/node_modules/node-machine-id/.babelrc",
+          "hash": "sha256:963bec7be84dc46cb84285e0f712f0daa7bbe824779b25ed3cfac21f59ae67af",
+          "size": 708,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/app.asar.unpacked/node_modules/node-machine-id/.babelrc"
+        },
+        {
+          "path": "resources/app.asar.unpacked/node_modules/node-machine-id/.eslintignore",
+          "hash": "sha256:790e3169bc19b046fe55ba1da6d13b976c28363c8c00462a2195fe5faf260910",
+          "size": 20,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/app.asar.unpacked/node_modules/node-machine-id/.eslintignore"
+        },
+        {
+          "path": "resources/app.asar.unpacked/node_modules/node-machine-id/dist/index.js",
+          "hash": "sha256:fbc7e17e8465a0bcedf37f2beb9a24b907a9b801b9783f14968e937b7cd85bf2",
+          "size": 18860,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/app.asar.unpacked/node_modules/node-machine-id/dist/index.js"
+        },
+        {
+          "path": "resources/app.asar.unpacked/node_modules/node-machine-id/index.js",
+          "hash": "sha256:97cb1695ce8506e856bdf01895d6aed76bd25cd05d6ac832bb48aa989c180b98",
+          "size": 2761,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/app.asar.unpacked/node_modules/node-machine-id/index.js"
+        },
+        {
+          "path": "resources/app.asar.unpacked/node_modules/node-machine-id/LICENSE",
+          "hash": "sha256:e6466a9964b3281c7048b0f318f4d24113a8e01941fb5268da55741150c98851",
+          "size": 1083,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/app.asar.unpacked/node_modules/node-machine-id/LICENSE"
+        },
+        {
+          "path": "resources/app.asar.unpacked/node_modules/node-machine-id/package.json",
+          "hash": "sha256:5d9d592f1565496fcef7532c162bc7b5826edb76bc5e414e57a57d580e45c2c8",
+          "size": 1804,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/app.asar.unpacked/node_modules/node-machine-id/package.json"
+        },
+        {
+          "path": "resources/app.asar.unpacked/node_modules/node-machine-id/webpack.config.babel.js",
+          "hash": "sha256:19f3e06fa8a714fcbb5cfa4702aaf97fe820db4a52f9fbb35c9df2c16564e30c",
+          "size": 1520,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/app.asar.unpacked/node_modules/node-machine-id/webpack.config.babel.js"
+        },
+        {
+          "path": "resources/client/SwissErrorReporter.exe",
+          "hash": "sha256:802823566f93d691b298a9ee4dba685e9a6a136a6411ec2cbc6c1e8afd7bb04b",
+          "size": 25079808,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/client/SwissErrorReporter.exe"
+        },
+        {
+          "path": "resources/elevate.exe",
+          "hash": "sha256:9b1fbf0c11c520ae714af8aa9af12cfd48503eedecd7398d8992ee94d1b4dc37",
+          "size": 107520,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources/elevate.exe"
+        },
+        {
+          "path": "resources.pak",
+          "hash": "sha256:1efdd507bb6f4fb07329ec7ec29ee00c952d6390bd5cfe3b41fb307c5caeab6c",
+          "size": 5281234,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/resources.pak"
+        },
+        {
+          "path": "snapshot_blob.bin",
+          "hash": "sha256:c1da41052abe31791ae90a9dbe54442a641e1ecbb018ef35c44e7aed05b8f72e",
+          "size": 306214,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/snapshot_blob.bin"
+        },
+        {
+          "path": "v8_context_snapshot.bin",
+          "hash": "sha256:83a8345ea197020e07fe2cf53e74f31d0cc632ca1537f5c9c1db2fb2665ab04f",
+          "size": 679161,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/v8_context_snapshot.bin"
+        },
+        {
+          "path": "vk_swiftshader.dll",
+          "hash": "sha256:46afb1ed7ab1b1a679e00784b2e78cc2358cec615553699624ff77882f55787b",
+          "size": 5312000,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/vk_swiftshader.dll"
+        },
+        {
+          "path": "vk_swiftshader_icd.json",
+          "hash": "sha256:32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9",
+          "size": 106,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/vk_swiftshader_icd.json"
+        },
+        {
+          "path": "vulkan-1.dll",
+          "hash": "sha256:fa6b4e20eb448746e2eff9a7fde7a62585e371f3497a6a928eade0a8ce8c1a9f",
+          "size": 954368,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/app/vulkan-1.dll"
+        }
+      ]
+    },
+    "updater": {
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "Updater.exe",
+          "hash": "sha256:fd366687a3a075f57517487021b9eba4976331118fd0e4d18122c09e163891ad",
+          "size": 71222275,
+          "url": "https://raw.githubusercontent.com/norexa/norexa-releases/main/releases/v1.0.0/updater/Updater.exe"
+        }
+      ]
+    },
+    "bootstrapper": {
+      "version": "1.0.0",
+      "files": []
+    }
+  }
+}
